@@ -1,0 +1,416 @@
+IQ-TREE 2.4.0 built Feb 12 2025
+
+Input file name: ./clean_76prots_totree_alignment_trim.fa
+Type of analysis: tree reconstruction + ultrafast bootstrap (1000 replicates)
+Random seed number: 66046
+
+REFERENCES
+----------
+
+To cite IQ-TREE please use:
+
+Bui Quang Minh, Heiko A. Schmidt, Olga Chernomor, Dominik Schrempf,
+Michael D. Woodhams, Arndt von Haeseler, and Robert Lanfear (2020)
+IQ-TREE 2: New models and efficient methods for phylogenetic inference
+in the genomic era. Mol. Biol. Evol., in press.
+https://doi.org/10.1093/molbev/msaa015
+
+Since you used ultrafast bootstrap (UFBoot) please also cite: 
+
+Diep Thi Hoang, Olga Chernomor, Arndt von Haeseler, Bui Quang Minh,
+and Le Sy Vinh (2018) UFBoot2: Improving the ultrafast bootstrap
+approximation. Mol. Biol. Evol., 35:518–522.
+https://doi.org/10.1093/molbev/msx281
+
+SEQUENCE ALIGNMENT
+------------------
+
+Input data: 76 sequences with 3753 amino-acid sites
+Number of constant sites: 1336 (= 35.5982% of all sites)
+Number of invariant (constant or ambiguous constant) sites: 1336 (= 35.5982% of all sites)
+Number of parsimony informative sites: 1888
+Number of distinct site patterns: 2683
+
+SUBSTITUTION PROCESS
+--------------------
+
+Model of substitution: JTT+R8
+
+State frequencies: (model)
+
+Model of rate heterogeneity: FreeRate with 8 categories
+Site proportion and rates:  (0.0698,0.0142) (0.1532,0.0851) (0.1476,0.2178) (0.1518,0.4807) (0.1809,0.9084) (0.1728,1.6110) (0.1007,2.9642) (0.0233,6.0014)
+
+ Category  Relative_rate  Proportion
+  1         0.0142         0.0698
+  2         0.0851         0.1532
+  3         0.2178         0.1476
+  4         0.4807         0.1518
+  5         0.9084         0.1809
+  6         1.6110         0.1728
+  7         2.9642         0.1007
+  8         6.0014         0.0233
+
+MAXIMUM LIKELIHOOD TREE
+-----------------------
+
+Log-likelihood of the tree: -139283.9758 (s.e. 2529.6379)
+Unconstrained log-likelihood (without tree): -27543.3113
+Number of free parameters (#branches + #model parameters): 163
+Akaike information criterion (AIC) score: 278893.9517
+Corrected Akaike information criterion (AICc) score: 278908.8483
+Bayesian information criterion (BIC) score: 279909.4924
+
+Total tree length (sum of branch lengths): 46.9592
+Sum of internal branch lengths: 10.9976 (23.4194% of tree length)
+
+NOTE: Tree is UNROOTED although outgroup taxon 'cion_paral2' is drawn at root
+Numbers in parentheses are  ultrafast bootstrap support (%)
+
++--------------------------------------cion_paral2
+|
+|                  +-----------------------------------------lamp_scn1abl
+|              +---| (75)
+|              |   +--------------------dm_para1
+|           +--| (72)
+|           |  +--------------lanc_scn1brainl2
+|  +--------| (100)
+|  |        +--------------------------lanc_scn1brainlb
++--| (89)
+|  |      +-----------------aplysia_sodch
+|  |  +---| (100)
+|  |  |   +--------------dm_para
+|  +--| (98)
+|     |   +-----------------------lanc_scn4abl2
+|     +---| (100)
+|         +--------------lanc_scn4abl
+|
+|       +-------------------------------------cion_paralog
+|   +---| (55)
+|   |   +--------------cion_cinav1a
++---| (53)
+    |              +----------------------myx_scn11a
+    |           +--| (98)
+    |           |  +----------lamp_scn4abl
+    |        +--| (66)
+    |        |  +---------lamp_scn2al2
+    |  +-----| (99)
+    |  |     |  +-------------------myx_scn8a
+    |  |     +--| (74)
+    |  |        +----------myx_scn3a
+    +--| (95)
+       |                                                 +----mm_SCN7A
+       |                                +----------------| (100)
+       |                                |                |  +--hs_SCN7A
+       |                                |                +--| (85)
+       |                                |                   +---sheep_SCN7A
+       |                             +--| (100)
+       |                             |  |  +--mm_SCN9A
+       |                             |  +--| (100)
+       |                             |     |  +--hs_SCN9A
+       |                             |     +--| (100)
+       |                             |        +--sheep_SCN9A
+       |                          +--| (100)
+       |                          |  +--gg_SCN9A
+       |                       +--| (100)
+       |                       |  |        +--gg_SCN1A
+       |                       |  |     +--| (100)
+       |                       |  |     |  |     +--hs_SCN1A
+       |                       |  |     |  |  +--| (65)
+       |                       |  |     |  |  |  +--mm_SCN1A
+       |                       |  |     |  +--| (100)
+       |                       |  |     |     +--sheep_SCN1A
+       |                       |  |  +--| (88)
+       |                       |  |  |  |  +--gg_SCN2A
+       |                       |  |  |  +--| (93)
+       |                       |  |  |     |  +--mm_SCN2A
+       |                       |  |  |     +--| (100)
+       |                       |  |  |        |  +--hs_SCN2A
+       |                       |  |  |        +--| (76)
+       |                       |  |  |           +--sheep_SCN2A
+       |                       |  +--| (63)
+       |                       |     |     +--sheep_SCN3A
+       |                       |     |  +--| (100)
+       |                       |     |  |  |  +--hs_SCN3A
+       |                       |     |  |  +--| (100)
+       |                       |     |  |     +--mm_SCN3A
+       |                       |     +--| (100)
+       |                       |        +--gg_SCN3A
+       |                    +--| (100)
+       |                    |  |  +---frog_SCN2A
+       |                    |  +--| (100)
+       |                    |     |  +--frog_SCN3A
+       |                    |     +--| (83)
+       |                    |        +--frog_SCN1A
+       |                 +--| (64)
+       |                 |  +--eshark_scn1lab
+       |              +--| (100)
+       |              |  |  +-------dr_scn1laa
+       |              |  +--| (100)
+       |              |     +--dr_scn1lab
+       |           +--| (99)
+       |           |  |  +---eshark_scn8a
+       |           |  +--| (100)
+       |           |     |     +---dr_scn8ab
+       |           |     |  +--| (100)
+       |           |     |  |  +--dr_scn8aa
+       |           |     +--| (99)
+       |           |        |  +--frog_SCN8A
+       |           |        +--| (100)
+       |           |           |  +--gg_SCN8A
+       |           |           +--| (100)
+       |           |              |  +--mm_SCN8A
+       |           |              +--| (100)
+       |           |                 |  +--hs_SCN8A
+       |           |                 +--| (99)
+       |           |                    +--sheep_SCN8A
+       |        +--| (85)
+       |        |  |  +--lamp_scn2al
+       |        |  +--| (100)
+       |        |     +--myx_scn2a
+       |     +--| (88)
+       |     |  |     +---------myx_scn4a
+       |     |  |  +--| (100)
+       |     |  |  |  +-----lamp_scn4a
+       |     |  +--| (99)
+       |     |     +----myx_scn1a
+       |  +--| (50)
+       |  |  |     +------dr_scn4ab
+       |  |  |  +--| (100)
+       |  |  |  |  +----dr_scn4aa
+       |  |  +--| (100)
+       |  |     |     +-----eshark_scn4a
+       |  |     |  +--| (69)
+       |  |     |  |  +---frog_SCN4A
+       |  |     +--| (71)
+       |  |        |  +--gg_SCN4A
+       |  |        +--| (98)
+       |  |           |  +--mm_SCN4A
+       |  |           +--| (100)
+       |  |              |  +--hs_SCN4A
+       |  |              +--| (100)
+       |  |                 +--sheep_SCN4A
+       +--| (98)
+          |                            +---mm_SCN11A
+          |              +-------------| (100)
+          |              |             |  +--hs_SCN11A
+          |              |             +--| (100)
+          |              |                +--sheep_SCN11A
+          |           +--| (98)
+          |           |  +------------gg_SCN11A
+          |        +--| (100)
+          |        |  |          +--mm_SCN10A
+          |        |  |       +--| (99)
+          |        |  |       |  +--hs_SCN10A
+          |        |  +-------| (100)
+          |        |          +--sheep_SCN10A
+          |     +--| (100)
+          |     |  |  +--gg_SCN5A
+          |     |  +--| (94)
+          |     |     |   +--sheep_SCN5A
+          |     |     +---| (100)
+          |     |         |  +--hs_SCN5A
+          |     |         +--| (100)
+          |     |            +--mm_SCN5A
+          |  +--| (100)
+          |  |  +--frog_SCN5A
+          +--| (100)
+             |   +---dr_scn121aa
+             +---| (100)
+                 +--dr_scn5lab
+
+Tree in newick format:
+
+(cion_paral2:2.7786764104,((((lamp_scn1abl:2.9778315585,dm_para1:1.4984711221)75:0.2900761241,lanc_scn1brainl2:1.0515086399)72:0.1146933715,lanc_scn1brainlb:1.8930877377)100:0.6523357780,((aplysia_sodch:1.3076628538,dm_para:1.0930451944)100:0.3100470308,(lanc_scn4abl2:1.7021242049,lanc_scn4abl:1.0654389206)100:0.3098239265)98:0.1959125331)89:0.1488986889,((cion_paralog:2.7104650146,cion_cinav1a:1.0768182201)55:0.3197714205,((((myx_scn11a:1.6679243824,lamp_scn4abl:0.7755794781)98:0.1332234493,lamp_scn2al2:0.7283972242)66:0.1071298285,(myx_scn8a:1.4571640101,myx_scn3a:0.7844925357)74:0.1227180271)99:0.4638065059,((((((((((((mm_SCN7A:0.3957261884,(hs_SCN7A:0.1964393542,sheep_SCN7A:0.3207261034)85:0.0632219655)100:1.2191804940,(mm_SCN9A:0.0468346846,(hs_SCN9A:0.0380384797,sheep_SCN9A:0.0403819614)100:0.0106333511)100:0.1084490302)100:0.1154382758,gg_SCN9A:0.2152714107)100:0.0612556892,(((gg_SCN1A:0.0479749161,((hs_SCN1A:0.0151877900,mm_SCN1A:0.0091005845)65:0.0022742703,sheep_SCN1A:0.0068668016)100:0.0819244857)100:0.0652716695,(gg_SCN2A:0.0489111200,(mm_SCN2A:0.0119256989,(hs_SCN2A:0.0100895849,sheep_SCN2A:0.0051442791)76:0.0053187552)100:0.0585406110)93:0.0109825421)88:0.0168040301,((sheep_SCN3A:0.0126953743,(hs_SCN3A:0.0135816635,mm_SCN3A:0.0209126563)100:0.0093591450)100:0.0948930616,gg_SCN3A:0.0439224926)100:0.0376342431)63:0.0154766502)100:0.0359587891,(frog_SCN2A:0.3393378287,(frog_SCN3A:0.1686703955,frog_SCN1A:0.1050977713)83:0.0196904478)100:0.0227474295)100:0.0413573869,eshark_scn1lab:0.2491558656)64:0.0211439173,(dr_scn1laa:0.5780799846,dr_scn1lab:0.1332090369)100:0.0967024753)100:0.0513797724,(eshark_scn8a:0.3338283835,((dr_scn8ab:0.3008066888,dr_scn8aa:0.1178685843)100:0.0628451319,(frog_SCN8A:0.1092476258,(gg_SCN8A:0.0766472973,(mm_SCN8A:0.0152220727,(hs_SCN8A:0.0005055620,sheep_SCN8A:0.0073762970)99:0.0020444483)100:0.0374983138)100:0.0522935750)100:0.0244409036)99:0.0461470913)100:0.1717954661)99:0.0658778011,(lamp_scn2al:0.1762901208,myx_scn2a:0.2624317231)100:0.1911869601)85:0.0431671949,((myx_scn4a:0.7441517021,lamp_scn4a:0.4211597409)100:0.1377203414,myx_scn1a:0.3943793606)99:0.0963751703)88:0.0387059140,((dr_scn4ab:0.4964992176,dr_scn4aa:0.3573395697)100:0.1885947439,((eshark_scn4a:0.4712528580,frog_SCN4A:0.2980523970)69:0.0572362858,(gg_SCN4A:0.2099401108,(mm_SCN4A:0.0468177487,(hs_SCN4A:0.0472051820,sheep_SCN4A:0.0713761407)100:0.0401926780)100:0.2704727675)98:0.0815976077)71:0.0500080152)100:0.2152337990)50:0.0329840451,((((((mm_SCN11A:0.3369918838,(hs_SCN11A:0.2334025244,sheep_SCN11A:0.2652240134)100:0.1377923880)100:0.9860144548,gg_SCN11A:0.9418479722)98:0.1800944726,((mm_SCN10A:0.2749763366,hs_SCN10A:0.1083102987)99:0.0401035537,sheep_SCN10A:0.1263588089)100:0.5652977178)100:0.1315626140,(gg_SCN5A:0.1538691069,(sheep_SCN5A:0.0558787825,(hs_SCN5A:0.0458161981,mm_SCN5A:0.0336850719)100:0.0224983027)100:0.2917969140)94:0.0646248007)100:0.1365487528,frog_SCN5A:0.2300441824)100:0.1017824632,(dr_scn121aa:0.2946611635,dr_scn5lab:0.2602303336)100:0.2795886459)100:0.1644221283)98:0.0992866592)95:0.1262301132)53:0.3294157984);
+
+CONSENSUS TREE
+--------------
+
+Consensus tree is constructed from 1000 bootstrap trees
+Log-likelihood of consensus tree: -139283.960645
+Robinson-Foulds distance between ML tree and consensus tree: 0
+
+Branches with support >0.000000% are kept (extended consensus)
+Branch lengths are optimized by maximum likelihood on original alignment
+Numbers in parentheses are bootstrap supports (%)
+
++--------------------------------------cion_paral2
+|
+|                  +-----------------------------------------lamp_scn1abl
+|              +---| (75)
+|              |   +--------------------dm_para1
+|           +--| (72)
+|           |  +--------------lanc_scn1brainl2
+|  +--------| (100)
+|  |        +--------------------------lanc_scn1brainlb
++--| (89)
+|  |      +-----------------aplysia_sodch
+|  |  +---| (100)
+|  |  |   +--------------dm_para
+|  +--| (98)
+|     |   +-----------------------lanc_scn4abl2
+|     +---| (100)
+|         +--------------lanc_scn4abl
+|
+|       +-------------------------------------cion_paralog
+|   +---| (55)
+|   |   +--------------cion_cinav1a
++---| (53)
+    |              +----------------------myx_scn11a
+    |           +--| (98)
+    |           |  +----------lamp_scn4abl
+    |        +--| (66)
+    |        |  +---------lamp_scn2al2
+    |  +-----| (99)
+    |  |     |  +-------------------myx_scn8a
+    |  |     +--| (74)
+    |  |        +----------myx_scn3a
+    +--| (95)
+       |                                                 +----mm_SCN7A
+       |                                +----------------| (100)
+       |                                |                |  +--hs_SCN7A
+       |                                |                +--| (85)
+       |                                |                   +---sheep_SCN7A
+       |                             +--| (100)
+       |                             |  |  +--mm_SCN9A
+       |                             |  +--| (100)
+       |                             |     |  +--hs_SCN9A
+       |                             |     +--| (100)
+       |                             |        +--sheep_SCN9A
+       |                          +--| (100)
+       |                          |  +--gg_SCN9A
+       |                       +--| (100)
+       |                       |  |        +--gg_SCN1A
+       |                       |  |     +--| (100)
+       |                       |  |     |  |     +--hs_SCN1A
+       |                       |  |     |  |  +--| (65)
+       |                       |  |     |  |  |  +--mm_SCN1A
+       |                       |  |     |  +--| (100)
+       |                       |  |     |     +--sheep_SCN1A
+       |                       |  |  +--| (88)
+       |                       |  |  |  |  +--gg_SCN2A
+       |                       |  |  |  +--| (93)
+       |                       |  |  |     |  +--mm_SCN2A
+       |                       |  |  |     +--| (100)
+       |                       |  |  |        |  +--hs_SCN2A
+       |                       |  |  |        +--| (76)
+       |                       |  |  |           +--sheep_SCN2A
+       |                       |  +--| (63)
+       |                       |     |     +--sheep_SCN3A
+       |                       |     |  +--| (100)
+       |                       |     |  |  |  +--hs_SCN3A
+       |                       |     |  |  +--| (100)
+       |                       |     |  |     +--mm_SCN3A
+       |                       |     +--| (100)
+       |                       |        +--gg_SCN3A
+       |                    +--| (100)
+       |                    |  |  +---frog_SCN2A
+       |                    |  +--| (100)
+       |                    |     |  +--frog_SCN3A
+       |                    |     +--| (83)
+       |                    |        +--frog_SCN1A
+       |                 +--| (64)
+       |                 |  +--eshark_scn1lab
+       |              +--| (100)
+       |              |  |  +-------dr_scn1laa
+       |              |  +--| (100)
+       |              |     +--dr_scn1lab
+       |           +--| (99)
+       |           |  |  +---eshark_scn8a
+       |           |  +--| (100)
+       |           |     |     +---dr_scn8ab
+       |           |     |  +--| (100)
+       |           |     |  |  +--dr_scn8aa
+       |           |     +--| (99)
+       |           |        |  +--frog_SCN8A
+       |           |        +--| (100)
+       |           |           |  +--gg_SCN8A
+       |           |           +--| (100)
+       |           |              |  +--mm_SCN8A
+       |           |              +--| (100)
+       |           |                 |  +--hs_SCN8A
+       |           |                 +--| (99)
+       |           |                    +--sheep_SCN8A
+       |        +--| (85)
+       |        |  |  +--lamp_scn2al
+       |        |  +--| (100)
+       |        |     +--myx_scn2a
+       |     +--| (88)
+       |     |  |     +---------myx_scn4a
+       |     |  |  +--| (100)
+       |     |  |  |  +-----lamp_scn4a
+       |     |  +--| (99)
+       |     |     +----myx_scn1a
+       |  +--| (50)
+       |  |  |     +------dr_scn4ab
+       |  |  |  +--| (100)
+       |  |  |  |  +----dr_scn4aa
+       |  |  +--| (100)
+       |  |     |     +-----eshark_scn4a
+       |  |     |  +--| (69)
+       |  |     |  |  +---frog_SCN4A
+       |  |     +--| (71)
+       |  |        |  +--gg_SCN4A
+       |  |        +--| (98)
+       |  |           |  +--mm_SCN4A
+       |  |           +--| (100)
+       |  |              |  +--hs_SCN4A
+       |  |              +--| (100)
+       |  |                 +--sheep_SCN4A
+       +--| (98)
+          |                            +---mm_SCN11A
+          |              +-------------| (100)
+          |              |             |  +--hs_SCN11A
+          |              |             +--| (100)
+          |              |                +--sheep_SCN11A
+          |           +--| (98)
+          |           |  +------------gg_SCN11A
+          |        +--| (100)
+          |        |  |          +--mm_SCN10A
+          |        |  |       +--| (99)
+          |        |  |       |  +--hs_SCN10A
+          |        |  +-------| (100)
+          |        |          +--sheep_SCN10A
+          |     +--| (100)
+          |     |  |  +--gg_SCN5A
+          |     |  +--| (94)
+          |     |     |   +--sheep_SCN5A
+          |     |     +---| (100)
+          |     |         |  +--hs_SCN5A
+          |     |         +--| (100)
+          |     |            +--mm_SCN5A
+          |  +--| (100)
+          |  |  +--frog_SCN5A
+          +--| (100)
+             |   +---dr_scn121aa
+             +---| (100)
+                 +--dr_scn5lab
+
+
+Consensus tree in newick format: 
+
+(cion_paral2:2.7868651364,((((lamp_scn1abl:2.9867180562,dm_para1:1.5031188392)75:0.2903875177,lanc_scn1brainl2:1.0545471736)72:0.1149603773,lanc_scn1brainlb:1.8987664640)100:0.6541536578,((aplysia_sodch:1.3115393464,dm_para:1.0964622105)100:0.3107749257,(lanc_scn4abl2:1.7071131406,lanc_scn4abl:1.0687413290)100:0.3104923006)98:0.1964446939)89:0.1493915498,((cion_paralog:2.7190667489,cion_cinav1a:1.0804912753)55:0.3203053575,((((myx_scn11a:1.6733996853,lamp_scn4abl:0.7787652124)98:0.1327699477,lamp_scn2al2:0.7307051784)66:0.1073326584,(myx_scn8a:1.4616967867,myx_scn3a:0.7871319611)74:0.1228153125)99:0.4651670465,((((((((((((mm_SCN7A:0.3971192721,(hs_SCN7A:0.1971084755,sheep_SCN7A:0.3218603220)85:0.0634256406)100:1.2234550485,(mm_SCN9A:0.0469857887,(hs_SCN9A:0.0381628206,sheep_SCN9A:0.0405183456)100:0.0106711317)100:0.1088197474)100:0.1158240216,gg_SCN9A:0.2160230129)100:0.0614362031,(((gg_SCN1A:0.0481361945,((hs_SCN1A:0.0152384162,mm_SCN1A:0.0091320350)65:0.0022811138,sheep_SCN1A:0.0068897924)100:0.0822022907)100:0.0654937512,(gg_SCN2A:0.0490762356,(mm_SCN2A:0.0119661904,(hs_SCN2A:0.0101243006,sheep_SCN2A:0.0051608570)76:0.0053364421)100:0.0587404197)93:0.0110160331)88:0.0168573910,((sheep_SCN3A:0.0127357650,(hs_SCN3A:0.0136269226,mm_SCN3A:0.0209827346)100:0.0093906778)100:0.0952162983,gg_SCN3A:0.0440675929)100:0.0377612171)63:0.0155263924)100:0.0360703540,(frog_SCN2A:0.3405054882,(frog_SCN3A:0.1692281868,frog_SCN1A:0.1054543125)83:0.0197471903)100:0.0228171713)100:0.0414784445,eshark_scn1lab:0.2499975132)64:0.0212009166,(dr_scn1laa:0.5800205020,dr_scn1lab:0.1336762902)100:0.0969757259)100:0.0515468124,(eshark_scn8a:0.3349443985,((dr_scn8ab:0.3017869903,dr_scn8aa:0.1183165538)100:0.0629645384,(frog_SCN8A:0.1095972770,(gg_SCN8A:0.0768914874,(mm_SCN8A:0.0152681962,(hs_SCN8A:0.0005067432,sheep_SCN8A:0.0074002028)99:0.0020513317)100:0.0376202634)100:0.0524666110)100:0.0245118529)99:0.0462921749)100:0.1723502400)99:0.0660733314,(lamp_scn2al:0.1768293334,myx_scn2a:0.2633150875)100:0.1918019209)85:0.0432816963,((myx_scn4a:0.7466175447,lamp_scn4a:0.4226296387)100:0.1380419783,myx_scn1a:0.3957104167)99:0.0966063185)88:0.0388345557,((dr_scn4ab:0.4981048516,dr_scn4aa:0.3585326886)100:0.1891213293,((eshark_scn4a:0.4727653902,frog_SCN4A:0.2990494719)69:0.0573498002,(gg_SCN4A:0.2105948075,(mm_SCN4A:0.0469505655,(hs_SCN4A:0.0473405634,sheep_SCN4A:0.0715962771)100:0.0403105854)100:0.2713237640)98:0.0818292688)71:0.0501556111)100:0.2158669992)50:0.0330617971,((((((mm_SCN11A:0.3379437944,(hs_SCN11A:0.2340716839,sheep_SCN11A:0.2660341677)100:0.1382208885)100:0.9891947970,gg_SCN11A:0.9448681309)98:0.1805131799,((mm_SCN10A:0.2757820629,hs_SCN10A:0.1086338476)99:0.0402266853,sheep_SCN10A:0.1266923894)100:0.5671213595)100:0.1318573686,(gg_SCN5A:0.1542922343,(sheep_SCN5A:0.0560272045,(hs_SCN5A:0.0459462731,mm_SCN5A:0.0337829617)100:0.0225672293)100:0.2927054098)94:0.0647884027)100:0.1369677241,frog_SCN5A:0.2307253396)100:0.1020974260,(dr_scn121aa:0.2955373173,dr_scn5lab:0.2610662136)100:0.2804107862)100:0.1649079698)98:0.0995044301)95:0.1264707949)53:0.3303230571);
+
+ALISIM COMMAND
+--------------
+To simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis, you can use the following command:
+
+--alisim simulated_MSA -t clean_76prots_tree_jttr8.treefile -m "JTT+R8{0.0697791,0.0142156,0.153184,0.0850862,0.147559,0.217798,0.151795,0.480676,0.180883,0.90835,0.172838,1.61101,0.100693,2.9642,0.0232694,6.0014}" --length 3753
+
+To mimic the alignment used to produce this analysis, i.e. simulate an alignment of the same length as the original alignment, using the tree and model parameters estimated from this analysis *and* copying the same gap positions as the original alignment, you can use the following command:
+
+iqtree -s ./clean_76prots_totree_alignment_trim.fa --alisim mimicked_MSA
+
+To simulate any number of alignments in either of the two commandlines above, use the --num-alignments options, for example mimic 100 alignments you would use the command line:
+
+iqtree -s ./clean_76prots_totree_alignment_trim.fa --alisim mimicked_MSA --num-alignments 100
+
+For more information on using AliSim, please visit: www.iqtree.org/doc/AliSim
+
+TIME STAMP
+----------
+
+Date and time: Thu Aug  7 13:32:11 2025
+Total CPU time used: 6233.276473 seconds (1h:43m:53s)
+Total wall-clock time used: 1057.209296 seconds (0h:17m:37s)
+
